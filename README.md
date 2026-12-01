@@ -7,9 +7,9 @@ $ cat about.conf
 ```
 
 ```ini
-[name]          Ketlyn Barbosa
-[role]          Software Engineer · Cloud Infra · IA Aplicada · Web
-[setup]         Arch Linux · VMs
+[name]            Ketlyn Barbosa
+[role]            Software Engineer · Cloud Infra · IA Aplicada · Web
+[setup]           Arch Linux · VMs
 ```
 
 ```bash
@@ -18,7 +18,7 @@ $ cat skills.conf
 
 ```ini
 [core]            Python · JavaScript · React · HTML5 · CSS3
-[ai & data]       LangChain · Pandas · Scikit-learn · Matplotlib · Pipelines de ML
+[ai & data]       LangChain · Pandas · Scikit-learn · Matplotlib · ML
 [apps]            Streamlit · Gradio · Django
 [devops & cloud]  Docker · CI/CD · Oracle Cloud · Git
 ```
@@ -31,6 +31,14 @@ $ ls projects/
   <a href="https://github.com/Nyemoon?tab=repositories">
     <img src="./assets/projects-cards.svg" alt="Projetos em destaque: Data_Pipeline_Validator, que valida e trata planilhas CSV/XLSX com relatórios e CI/CD, e May, consultora de negócios com IA que usa function calling para analisar dados e gerar relatórios" />
   </a>
+</p>
+
+<p align="center">
+  <sub>
+    <a href="https://github.com/Nyemoon/Data_Pipeline_Validator">Data_Pipeline_Validator</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Nyemoon/May">May</a>
+  </sub>
 </p>
 
 ```bash
