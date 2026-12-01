@@ -7,9 +7,9 @@ $ cat about.conf
 ```
 
 ```ini
-[name]            Ketlyn Barbosa
-[role]            Software Engineer · Cloud Infra · IA Aplicada · Web
-[setup]           Arch Linux · VMs
+[name]    Ketlyn Barbosa
+[role]    Software Engineer · Cloud & IA
+[setup]   Arch Linux · VMs
 ```
 
 ```bash
@@ -17,10 +17,10 @@ $ cat skills.conf
 ```
 
 ```ini
-[core]            Python · JavaScript · React · HTML5 · CSS3
-[ai & data]       LangChain · Pandas · Scikit-learn · Matplotlib · ML
-[apps]            Streamlit · Gradio · Django
-[devops & cloud]  Docker · CI/CD · Oracle Cloud · Git
+[core]    Python · JS · React · HTML5 · CSS3
+[ai/data] LangChain · Pandas · Scikit-learn
+[apps]    Streamlit · Gradio · Django
+[infra]   Docker · CI/CD · Oracle Cloud · Git
 ```
 
 ```bash
