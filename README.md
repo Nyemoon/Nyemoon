@@ -29,7 +29,7 @@ $ ls projects/
 
 <p align="center">
   <a href="https://github.com/Nyemoon?tab=repositories">
-    <img src="./assets/projects-cards.svg" width="580" alt="Projetos em destaque: Data_Pipeline_Validator, que valida e trata planilhas CSV/XLSX com relatórios e CI/CD, e May, consultora de negócios com IA que usa function calling para analisar dados e gerar relatórios" />
+    <img src="./assets/projects-cards.svg" alt="Projetos em destaque: Data_Pipeline_Validator, que valida e trata planilhas CSV/XLSX com relatórios e CI/CD, e May, consultora de negócios com IA que usa function calling para analisar dados e gerar relatórios" />
   </a>
 </p>
 
