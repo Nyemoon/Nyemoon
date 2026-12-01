@@ -1,20 +1,15 @@
 <p align="center">
-  <img src="./assets/moon-to-sun-740 (1).svg" alt="transição da lua para o sol" />
+  <img src="./assets/banner_nyemoon.svg" alt="Banner de Ketlyn Barbosa, Software Engineer" />
 </p>
 
-```YAML
-nyemoon@github ~ [session: active]
-```
-
 ```bash
-$ whoami
+$ cat about.conf
 ```
 
-```YAML
-Ketlyn Barbosa
-alias:      Nyemoon
-
-"O sol simplesmente é o que ele foi feito pra ser"
+```ini
+[name]          Ketlyn Barbosa
+[role]          Software Engineer · Cloud Infra · IA Aplicada · Web
+[setup]         Arch Linux · VMs
 ```
 
 ```bash
@@ -22,14 +17,10 @@ $ cat skills.conf
 ```
 
 ```ini
-[focus & roles]              Frontend UI/UX · Responsive Design · Data & Machine Learning · Open-Source
-[languages]                  Python · JavaScript (ES6+) · HTML5 · CSS3 · SQL
-[frontend]                   React · Vue · Vite · Bootstrap
-[backend & apis]             Django · Node.js · REST API
-[data science & ml]          Pandas · NumPy · Scikit-learn · Matplotlib · TF-IDF
-[apps & prototyping]         Streamlit · Gradio
-[testing & ci]               pytest · GitHub Actions · CI/CD
-[database & cloud]           MySQL · Oracle Cloud
+[core]            Python · JavaScript · React · HTML5 · CSS3
+[ai & data]       LangChain · Pandas · Scikit-learn · Matplotlib · Pipelines de ML
+[apps]            Streamlit · Gradio · Django
+[devops & cloud]  Docker · CI/CD · Oracle Cloud · Git
 ```
 
 ```bash
@@ -37,35 +28,22 @@ $ ls projects/
 ```
 
 <p align="center">
-  <img src="./assets/projects-cards-740 (1).svg" alt="projetos em destaque" />
+  <a href="https://github.com/Nyemoon?tab=repositories">
+    <img src="./assets/projects-cards.svg" alt="Projetos em destaque: Data_Pipeline_Validator, que valida e trata planilhas CSV/XLSX com relatórios e CI/CD, e May, consultora de negócios com IA que usa function calling para analisar dados e gerar relatórios" />
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Nyemoon/Data_Pipeline_Validator"><b>💜 Data_Pipeline_Validator</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Nyemoon/May"><b>💜 May</b></a>
-</p>
 
 ```bash
-$ cat phase.sh --progress
+$ cat contact.conf
 ```
-
-<p align="center">
-  <img src="./assets/moon-phases-bars-740.svg" alt="moon phases" />
-</p>
-
-```bash
-$ _
-```
-
-<br/>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/ketlyn-barbosa-a995833aa">
-    <img src="https://img.shields.io/badge/-LinkedIn-e7dfff?style=for-the-badge&logo=linkedin&logoColor=4a2a9a&labelColor=d8ccff" height="35"/>
+    <img src="https://img.shields.io/badge/-LinkedIn-e7dfff?style=for-the-badge&logo=linkedin&logoColor=4a2a9a&labelColor=d8ccff" height="35" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:ketlynbarbosa783@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-e7dfff?style=for-the-badge&logo=gmail&logoColor=4a2a9a&labelColor=d8ccff" height="35"/>
+    <img src="https://img.shields.io/badge/-Gmail-e7dfff?style=for-the-badge&logo=gmail&logoColor=4a2a9a&labelColor=d8ccff" height="35" alt="Gmail" />
   </a>
 </div>
