@@ -1,4 +1,4 @@
-<svg viewBox="0 0 740 336" width="740" height="336" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<svg viewBox="0 0 740 336" width="580" height="263" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
   <title id="t">Projetos em destaque</title>
   <desc id="d">Pixel art de um coelho ao lado de uma lua crescente, com estrelas brilhando. Projetos: Data_Pipeline_Validator, que valida e trata planilhas CSV/XLSX com testes automatizados e CI/CD, e May, consultora de negócios com IA que usa function calling.</desc>
   <defs>
